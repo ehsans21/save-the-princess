@@ -1,0 +1,42 @@
+# Unity generated
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+
+# Unity asset meta files (keep these for version control)
+# !/Assets/**/*.meta
+
+# Crash reports
+/[Cc]rash[Rr]eports/
+
+# OS generated
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.suo
+*.user
+*.sln
+*.csproj
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Duplicate level file (canonical copy is in Assets/Resources/Levels/)
+save_the_princess_levels.json
+
+# Claude memory (local only)
+.claude/
